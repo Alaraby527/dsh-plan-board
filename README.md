@@ -60,7 +60,7 @@ git clone https://github.com/Alaraby527/dsh-plan-board.git ~/.dsh/profiles/deskt
 #    "dsh-plan-board"
 
 # 3. 建好 node_modules 链接并重启 DSH
-ln -s ../../vendor/dsh-plan-board ~/.dsh/profiles/desktop/node_modules/dsh-plan-board
+ln -s ../vendor/dsh-plan-board ~/.dsh/profiles/desktop/node_modules/dsh-plan-board
 ```
 
 要求 DSH `>= 0.2.2`：这个版本才支持 `stateSchema + wire` 的会话投影注册，旧版插件接口上不来。

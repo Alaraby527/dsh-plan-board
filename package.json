@@ -1,0 +1,44 @@
+{
+  "name": "dsh-plan-board",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plan board for DeepSeek Harness: stages as a vertical flow graph, live tasks pinned under the current stage, user edits flow back to the agent.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alaraby527/dsh-plan-board.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plan",
+    "projection",
+    "flow-graph"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./config/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1 <5.0.0",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-0 <0.3.0-0"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
+  }
+}

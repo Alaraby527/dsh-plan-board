@@ -1,6 +1,6 @@
 {
   "name": "dsh-plan-board",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Plan board for DeepSeek Harness: stages as a vertical flow graph, live tasks pinned under the current stage, user edits flow back to the agent.",
   "license": "MIT",
